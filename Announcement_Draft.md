@@ -7,4 +7,4 @@ ldSpider 1.1 introduces a couple of new features including:
   * The crawled data can be written to a Triple Store using SPARQL/Update
   * It can be configured to follow only ABox and/or TBox links. This can be used for example to configure the crawler to get the schema together with the primary data.
 
-More information about ldSpider 1.1, including the download, can be found at http://code.google.com/p/ldspider/
+More information about ldSpider 1.1, including the download, can be found at http://github.com/ldspider/ldspider
