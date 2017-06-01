@@ -3,7 +3,7 @@ This tutorial provides a short walk-through on how to implement a simple parser 
 # Contents #
 
 # Prerequisites #
-In order to get started using the LDSpider API, get the most recent version from the [Downloads](http://code.google.com/p/ldspider/downloads/list). Alternatively, you can use the current version from the [repository](https://ldspider.googlecode.com/svn/trunk/).
+In order to get started using the LDSpider API, get the most recent version from the [Releases](https://github.com/ldspider/ldspider/wiki/GettingStartedAPI). Alternatively, you can use the current version from this repository.
 ## Dependencies ##
 LDSpider has its dependencies managed using maven.
 # Implementing a simple Crawler #
