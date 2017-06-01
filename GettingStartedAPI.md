@@ -35,7 +35,7 @@ crawler.setContentHandler(contentHandler);
 ```
 An overview over all available Content Handlers can be found [here](Hooks#ContentHandler)
 ## Setting the Sink ##
-Finally, we need to define a sink, which can be used by the Crawler to write the extracted statements. In this example, we write all statements to a file using the N-QUADS format. For his purpose, we use the SinkCallback class which can use an arbitrary callback from the NxParser library (http://sw.deri.org/2006/08/nxparser/) to write the statements. Among others, NxParser includes a callback to write N-QUADS:
+Finally, we need to define a sink, which can be used by the Crawler to write the extracted statements. In this example, we write all statements to a file using the N-QUADS format. For his purpose, we use the SinkCallback class which can use an arbitrary callback from the NxParser library (http://github.com/nxparser/nxparser) to write the statements. Among others, NxParser includes a callback to write N-QUADS:
 ```
 OutputStream os = new FileOutputStream(outputFile);
 Sink sink = new SinkCallback(new CallbackNQOutputStream(os));
